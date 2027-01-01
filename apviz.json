@@ -1,0 +1,955 @@
+{
+ "format": 1,
+ "models": [
+  {
+   "id": "911ts",
+   "name": "Porsche 911 Turbo S",
+   "version": "1.0",
+   "author": "wangzhenyu",
+   "description": "1:1 比例的保时捷 911 Turbo S（992）。灯光、转向、刹车与开门/前后备箱动作沿用 Model 3 的接口；车漆由原厂配色系统控制。",
+   "changes": "首个版本。",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
+    ]
+   },
+   "root": "models/911ts/resources",
+   "pictures": "models/911ts/preview",
+   "files": [
+    {
+     "path": ".import/911_Badge.png-f534974673cd81f2a7ec19d8d1ca9951.stex",
+     "size": 43657,
+     "sha256": "361ed4566c7b85357452ca950cd1152814e6c284681f5e622c91c24eddcc0c1e"
+    },
+    {
+     "path": ".import/911_BadgeNrml.png-256a4713cc8e9ed8b41d8d5cf39ba6f9.stex",
+     "size": 243985,
+     "sha256": "b318467feaf69bd9516125307d3546ac1f0ded9f7469b0459a14b5d7cca3c6d9"
+    },
+    {
+     "path": ".import/911_CarbonNrml.png-104be931ffa463d7f348e59955a9310b.stex",
+     "size": 76346,
+     "sha256": "86de0cfc3fd08e7c2ee0a811aff4cc7811bcbc90661e7920b2ce7e936713b97d"
+    },
+    {
+     "path": ".import/911_Gauges.png-418b6e56fbab3c583c22b3132aca6027.stex",
+     "size": 598332,
+     "sha256": "d4dd42af4a82075e3ba9f3686acb0409ce91dcaa9df9419abc3b4912f145ddb3"
+    },
+    {
+     "path": ".import/911_Ground.png-cc74eb8311673858f3e46f907f990fde.stex",
+     "size": 5561,
+     "sha256": "479b24b6b3a5a2b1f51ed9044471a4406b6ab8129a62e5a0a90b752e406bd979"
+    },
+    {
+     "path": ".import/911_LeatherNrml.png-3dde707c2bf38c773e654f9167079bcf.stex",
+     "size": 148287,
+     "sha256": "f9d4248e26b5ed1fc5d2cf93a10286909fd80eb331f2a6ff2ae3dd9c5f76e504"
+    },
+    {
+     "path": ".import/911_PlasticNrml.png-4e444620610814d37aa1146469239396.stex",
+     "size": 141620,
+     "sha256": "aa7171148a7aca768ec7b6e0bf09a202c83f112a6949f8d92ec7afb539213430"
+    },
+    {
+     "path": ".import/911_RimNrml.png-52d7e89bffa259d1497809f5d0b2ada4.stex",
+     "size": 15513,
+     "sha256": "90d8719fd4ed417e434397c3f6274086a28e0a0c2c2ea302723eb8789e70ca06"
+    },
+    {
+     "path": ".import/911_RotorNrml.png-2e4c345cafb89b97a61fc04b122f3252.stex",
+     "size": 1463,
+     "sha256": "f4b1adbdb435da5dac5fbb547271a16c48d0260b12b9bb67effed35e52be49d6"
+    },
+    {
+     "path": ".import/911_RotorRough.png-aa49522262f00887aa6620bd5d3dbfa7.stex",
+     "size": 1009,
+     "sha256": "bae1e4004229b9fb18ec74c5bfc992572f027d03eedd3d9ff9e3d24750be9ab8"
+    },
+    {
+     "path": ".import/911_SeatbeltNrml.png-34c52af14987c077c5bc6791d41609cf.stex",
+     "size": 115944,
+     "sha256": "d872b5bc9b0b57b82de158c391f737955182fa64fcc93dd18b4c0388162492df"
+    },
+    {
+     "path": ".import/911_Symbols.png-c1c558af987767b581c74e5e4006f332.stex",
+     "size": 271086,
+     "sha256": "0218245df897a7dad11f2b296236d0ba40006753bdf61d00f72b74db6895a359"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 42993,
+     "sha256": "88872bcc2f5f4e7914db0def61a84791c13218f53dd5491819800fd82548a798"
+    },
+    {
+     "path": "Ego/911/911_RearFog.shader",
+     "size": 234,
+     "sha256": "37ebeffafb92bad2ce653639afc7bb6377e4c3e9da800fc2940c3b661f4bf376"
+    },
+    {
+     "path": "Ego/911/911_RearFog.tres",
+     "size": 201,
+     "sha256": "e67ad3cb6e4332d89d030b3d1566d7d708d1bdc4e853ced30f85419195e2f1ec"
+    },
+    {
+     "path": "Ego/911/F911_Brakes.gd",
+     "size": 282,
+     "sha256": "4413da6db3c838388b32f512486ea49a63ed51032c3530ada01d524c4a0c9733"
+    },
+    {
+     "path": "Ego/911/F911_Brakes_F.tscn",
+     "size": 1365,
+     "sha256": "f93e042caef8425f01a5f454b959bded5731d2836a6cd76d5e8d3563e4d9e179"
+    },
+    {
+     "path": "Ego/911/F911_Brakes_R.tscn",
+     "size": 1365,
+     "sha256": "3ac7994c3c95d4a1769f70e0ba8062a0ca03899b6901958818ef99cd787fde60"
+    },
+    {
+     "path": "Ego/911/F911_Wheel.gd",
+     "size": 593,
+     "sha256": "c1df054cf52ba89d88cf89e854eee44103eb484d06651f57086af920446976cd"
+    },
+    {
+     "path": "Ego/911/F911_Wheel.tscn",
+     "size": 1474,
+     "sha256": "a413839d4c073d0a94a70828e81e285f06555f1bb40accfd62d29a0fab8f84be"
+    },
+    {
+     "path": "Ego/911/Materials/911_alcantara.tres",
+     "size": 219,
+     "sha256": "69b312438b3047b00af7688dd94b22e8e42833aea5174d50b473100e9aac53cd"
+    },
+    {
+     "path": "Ego/911/Materials/911_badge.tres",
+     "size": 512,
+     "sha256": "ab00673915cdac12da72a0bdd29ce59a5dc7800f8828e57da354a080fa6fc8cd"
+    },
+    {
+     "path": "Ego/911/Materials/911_caliper.tres",
+     "size": 216,
+     "sha256": "52a3a66e59fc8e3667e68bc6dc982c291f7809ebe13f80cb231fe2924d9e1a99"
+    },
+    {
+     "path": "Ego/911/Materials/911_carbon.tres",
+     "size": 359,
+     "sha256": "684c95d2b823d8082f17a27532f132dcee9f2d7095ccd6be3be4d6c8637a329d"
+    },
+    {
+     "path": "Ego/911/Materials/911_carpet.tres",
+     "size": 216,
+     "sha256": "db444f2299d8e932534364c2f6f6195ff77f9ae3a11efc47fb1f6b886f36ad1d"
+    },
+    {
+     "path": "Ego/911/Materials/911_chrome.tres",
+     "size": 210,
+     "sha256": "f57c364ff6f60b5c0c8e4a8c7ba80b3ac6cdccc0a51f9a6229d88613e06ace41"
+    },
+    {
+     "path": "Ego/911/Materials/911_chrome_dark.tres",
+     "size": 218,
+     "sha256": "90d15dae6f4bd2445aabb45d0d07eff8c92c3c1c55098485861125ab148a170b"
+    },
+    {
+     "path": "Ego/911/Materials/911_emit_amber.tres",
+     "size": 220,
+     "sha256": "217bfe9fea7b9af13d0a9ec8cdc4179743c42cb2d818812f29cd94fa9347d7ec"
+    },
+    {
+     "path": "Ego/911/Materials/911_emit_red.tres",
+     "size": 218,
+     "sha256": "1f06987ae143d4032594674f0910ab1fca6493f52fbe98aa05f28f78d27169d1"
+    },
+    {
+     "path": "Ego/911/Materials/911_emit_white.tres",
+     "size": 220,
+     "sha256": "a6e7b0131834d0437c3a7f751cd6074c4d3060bd7325c0b124d2412e927c6c1b"
+    },
+    {
+     "path": "Ego/911/Materials/911_gauges.tres",
+     "size": 423,
+     "sha256": "5c0d84223598c30890bddf6c0bd9a35fa23c694eaab6679491c2228e09e28008"
+    },
+    {
+     "path": "Ego/911/Materials/911_glass.tres",
+     "size": 262,
+     "sha256": "28b1ed41731fa872c40f5d9d2bc7029c9b9f6fa2f2735d7d95ec86e5c886db2d"
+    },
+    {
+     "path": "Ego/911/Materials/911_glass_clear.tres",
+     "size": 267,
+     "sha256": "69be8e90193f7f9ff2fab6f43280f4380de1ab18d5d2e0d2403d43ae776cf9b9"
+    },
+    {
+     "path": "Ego/911/Materials/911_glass_red.tres",
+     "size": 266,
+     "sha256": "c4b6c270748fb76d455b404c377d2a73e6177f7a92e96b9cf1fe02d2c96d2aab"
+    },
+    {
+     "path": "Ego/911/Materials/911_ground.tres",
+     "size": 367,
+     "sha256": "04f2d996a8c0ac41f5ac5775690e43284f13038a68d001dc1397dfb6b043f0c3"
+    },
+    {
+     "path": "Ego/911/Materials/911_leather.tres",
+     "size": 359,
+     "sha256": "894826f9768e9114057c30328c4aeef9522cfbcdd1df736f0d2c57bbf01bb34b"
+    },
+    {
+     "path": "Ego/911/Materials/911_lens_amber.tres",
+     "size": 265,
+     "sha256": "397059dc56d29ca05bbe76bb9ce7f8fcb9b2cfe726abc8437ba5983ae7966bd6"
+    },
+    {
+     "path": "Ego/911/Materials/911_metal.tres",
+     "size": 214,
+     "sha256": "aab8a65bcafdedf68d3f39e9fe9670d23473f5546005909c70cc4a307c09695c"
+    },
+    {
+     "path": "Ego/911/Materials/911_metal_dark.tres",
+     "size": 219,
+     "sha256": "9edb4d5eac49ab5af09a87651341ee63731d7b8f04b3e4f79b994ed0b85132b7"
+    },
+    {
+     "path": "Ego/911/Materials/911_mirror.tres",
+     "size": 210,
+     "sha256": "0517ea2ff6fc866b20e074a09cf33b304545e1997325bc15b6a156e27ac10f2d"
+    },
+    {
+     "path": "Ego/911/Materials/911_paint.tres",
+     "size": 204,
+     "sha256": "2cb250bc90a837667949d858ec2ced8b3818ebbd0126739fa5c3521de9406b73"
+    },
+    {
+     "path": "Ego/911/Materials/911_paint_dark.tres",
+     "size": 221,
+     "sha256": "27b5ae4ee26bbba6e09848a99dacce2f569037228ac45e2ed2f5f9b81b5b2298"
+    },
+    {
+     "path": "Ego/911/Materials/911_plastic.tres",
+     "size": 379,
+     "sha256": "f14b6b23a08825433d5bd01de36d7b4fd1a4c5f852e0d4702144f28c7796b2d9"
+    },
+    {
+     "path": "Ego/911/Materials/911_plastic_gloss.tres",
+     "size": 222,
+     "sha256": "2ab816a9c1bb03259650b5972c20736c1000ce419059c10ffe03bc7bb557a703"
+    },
+    {
+     "path": "Ego/911/Materials/911_plate.tres",
+     "size": 208,
+     "sha256": "5c89b9012dae9a9f3568e6b68a2438b0c39e2c804f1ffaa3e2118f9432b12383"
+    },
+    {
+     "path": "Ego/911/Materials/911_reflector.tres",
+     "size": 213,
+     "sha256": "f2d7212be7bc8637aa381c4dc837639d5407fe6ef5dc5542a02f591015da7e90"
+    },
+    {
+     "path": "Ego/911/Materials/911_rim.tres",
+     "size": 347,
+     "sha256": "ce90f9aefddbd85023ae4571a227c354078842688e35a15dfe708518ae4f1347"
+    },
+    {
+     "path": "Ego/911/Materials/911_rotor.tres",
+     "size": 503,
+     "sha256": "ffb5d9ea9d9ada2e7bfea7a9677b0c48887d999dceb9e7959d3a50f977a97af9"
+    },
+    {
+     "path": "Ego/911/Materials/911_rubber.tres",
+     "size": 216,
+     "sha256": "22c29cdf28b4ca5ca9bea31be0d37e5cf78f370b07489f8fd347b5f3b168ead8"
+    },
+    {
+     "path": "Ego/911/Materials/911_seatbelt.tres",
+     "size": 358,
+     "sha256": "dfac5c4c5822575435b27cc71cdfba0fc1d98396e89d4df528698461f9234afc"
+    },
+    {
+     "path": "Ego/911/Materials/911_stitch_red.tres",
+     "size": 218,
+     "sha256": "c16eff5efc15a79421c10334768d084723370182df530294b0110d67d05dc529"
+    },
+    {
+     "path": "Ego/911/Materials/911_symbols.tres",
+     "size": 424,
+     "sha256": "92d38d9c3e0e00f8dd0a631d8ee0a7a71f11cef6319a62e7e0c791cb33c6e34d"
+    },
+    {
+     "path": "Ego/911/Materials/911_tire.tres",
+     "size": 214,
+     "sha256": "037f9224cc7bd2e7acd4997c5915c83f2642d3b5500b0e74b485f060f46ee70c"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Body.mesh",
+     "size": 1883264,
+     "sha256": "0d998e1505091fe0855a995f2d828fb5ce0536d3051db37012cd6b4eebdd7741"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeAll.mesh",
+     "size": 17234,
+     "sha256": "2b18414872ea732768de4dedf76b0a970618fbe6c10c99ecbecd70224198cab6"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeCenter.mesh",
+     "size": 2606,
+     "sha256": "dd916ed55386487a1264a1be20531c5a5950f23922fd9bc3fac963ba15cc79b5"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeFL.mesh",
+     "size": 61241,
+     "sha256": "968f436fbce7881594dc464a61adab037c9411f4233235a12f08ceaac3297c49"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeFR.mesh",
+     "size": 61101,
+     "sha256": "a94b423371399232633cbc1fbb4bcc5d7a73306f878faa001a51b689afa9f57e"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeL.mesh",
+     "size": 8014,
+     "sha256": "640475627b25849e9b511ccd2ddce09d4e2c6c4d2f2c03fa9e80e7842324516f"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeR.mesh",
+     "size": 8014,
+     "sha256": "aaf7771662159abce9ca75340010c6b700a8acb801d64b2265d8b9b49da07c14"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeRL.mesh",
+     "size": 53757,
+     "sha256": "dbe532517d8b2ab5cc2edfbffcf052da54e0d6ea8c84a7576d941c72dac920cc"
+    },
+    {
+     "path": "Ego/911/Meshes/911_BrakeRR.mesh",
+     "size": 53657,
+     "sha256": "87e7d93797fa6e48b30fe43a1f89e45da4d0d34cc9449258574b1c0fc35c9600"
+    },
+    {
+     "path": "Ego/911/Meshes/911_DoorL.mesh",
+     "size": 168972,
+     "sha256": "547ea14f3dd4af9fcc2faaa93e636447751bda432a575eb33d03ba76ed857b66"
+    },
+    {
+     "path": "Ego/911/Meshes/911_DoorR.mesh",
+     "size": 165836,
+     "sha256": "4c0ebb42a95d8ae0844563266cf7cd6c1059f9cce1846a2778fa7a5983791c13"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Drl.mesh",
+     "size": 46792,
+     "sha256": "2b42e1ac23f77e6b913f85ec28247301b9106101401197f68c93d1a9c4ca4c7d"
+    },
+    {
+     "path": "Ego/911/Meshes/911_DrlL.mesh",
+     "size": 28972,
+     "sha256": "06fc73ebd7c271a71e3c1d0abb9263df800d9b1e417b6e7cee4fb2020b63ed35"
+    },
+    {
+     "path": "Ego/911/Meshes/911_DrlR.mesh",
+     "size": 18424,
+     "sha256": "ec6e684ff10616aed0baeb181b23a07997e6e54d5ee565b188494877ecee6091"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Empty.mesh",
+     "size": 681,
+     "sha256": "84494756338d46a835dfdd1571d4b2eaf96f81caeae4c7a9cbddc7d85d9c9600"
+    },
+    {
+     "path": "Ego/911/Meshes/911_FogRearL.mesh",
+     "size": 2002,
+     "sha256": "dc3e29d4924f78ac5bf5e3a3647ac6ebf3788ee44ef8f2ab655fc0748c18f230"
+    },
+    {
+     "path": "Ego/911/Meshes/911_FogRearR.mesh",
+     "size": 2002,
+     "sha256": "745046749f6a23c1b5c10f3fc6dfbe445687b44abc0eb0dd715ea6a653a81531"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Ground.mesh",
+     "size": 708,
+     "sha256": "e2028346c0a88e4ffd5a015f9ad5ffa553f5ee4b009ed5971377d8a97d09838f"
+    },
+    {
+     "path": "Ego/911/Meshes/911_HeadlightL.mesh",
+     "size": 4276,
+     "sha256": "32cd5130511731207d55c1dff8f720687bfad9ace3835e29a5bff4379c21736e"
+    },
+    {
+     "path": "Ego/911/Meshes/911_HeadlightR.mesh",
+     "size": 3820,
+     "sha256": "f37bb42186fb5fd4b528db91090857320cbd0b5ad71e2c8a92586dad31e815a8"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Headlights.mesh",
+     "size": 7492,
+     "sha256": "17f959ac3369d10e765bbb052bcac6cef8b13e3da3a14ac95bb5b061ef58b754"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Hood.mesh",
+     "size": 91893,
+     "sha256": "1371e8dbf2cd3a123769909b6afe8cac46946dd8dbf989f1940f2d767f61b9c8"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Interior.mesh",
+     "size": 496236,
+     "sha256": "f280c54af6a117035657127e7d7c0e7367ea673cb09caf087c656d71f8c36f71"
+    },
+    {
+     "path": "Ego/911/Meshes/911_ReverseL.mesh",
+     "size": 2640,
+     "sha256": "d1a9368862ebdf98d13d2cceb01f9d512ad275ee5ed98b2cd9ffa944b95a05f9"
+    },
+    {
+     "path": "Ego/911/Meshes/911_ReverseR.mesh",
+     "size": 2640,
+     "sha256": "45688ebce25e2eb0daa57e38c33ac55762dd055d3228640d5f843b18c73b39c2"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Tail.mesh",
+     "size": 15230,
+     "sha256": "9a30e60bfacbfbb87582b0711038c28273484b98fabee2abd32666fff4cfde5f"
+    },
+    {
+     "path": "Ego/911/Meshes/911_Trunk.mesh",
+     "size": 141385,
+     "sha256": "a7f330173b75d076ba0256619f60ebd6ab2048d01b0b8f302b473c29da7df3d2"
+    },
+    {
+     "path": "Ego/911/Meshes/911_TurnL.mesh",
+     "size": 17080,
+     "sha256": "5895e9ecfef8abf192626d13bc90bfbd6188b83ade7901b4130e8299be2ac92d"
+    },
+    {
+     "path": "Ego/911/Meshes/911_TurnR.mesh",
+     "size": 17248,
+     "sha256": "0da30aac455f766c3f4f71e056a6e4e58b9547534122bbb8a9d08e6bf06cadb7"
+    },
+    {
+     "path": "Ego/911/Meshes/911_TurnRearL.mesh",
+     "size": 2004,
+     "sha256": "8a891728cdae2d77a22a2d7c6c5e7ac5cf3637ae3537749c3b614ec999ce76de"
+    },
+    {
+     "path": "Ego/911/Meshes/911_TurnRearR.mesh",
+     "size": 2004,
+     "sha256": "f0a6c645be2d4fe53898ba1544fe5ede70f8fdb36fedb5932df4f676256b5835"
+    },
+    {
+     "path": "Ego/911/Meshes/911_WheelFL.mesh",
+     "size": 133998,
+     "sha256": "c29c459a06994233fac17ca2a0490069c840966b5e56a0d2f154d1c1ed2e0dd9"
+    },
+    {
+     "path": "Ego/911/Meshes/911_WheelFR.mesh",
+     "size": 132942,
+     "sha256": "c2cfd90b07748d4113ffae3325723e3829a657e8f362ec6ff8ae6b09ac4a80c3"
+    },
+    {
+     "path": "Ego/911/Meshes/911_WheelRL.mesh",
+     "size": 132282,
+     "sha256": "01776d114ab459f99f659626cfe45970484f5bd4a195f360215bc12a12fd09f1"
+    },
+    {
+     "path": "Ego/911/Meshes/911_WheelRR.mesh",
+     "size": 131778,
+     "sha256": "0c242bc8565d8a0937d5f6c200025f9c40081984e60662cbcf79e68119dd91a4"
+    },
+    {
+     "path": "Ego/911/Meshes/911_WindowL.mesh",
+     "size": 10591,
+     "sha256": "80fa1d70e98af549b429a07fccb72f77e4e3919ff6bc8e41337164ef12fe0899"
+    },
+    {
+     "path": "Ego/911/Meshes/911_WindowR.mesh",
+     "size": 10547,
+     "sha256": "b831790698ea2ed5e691df5ca914584b559044a35b45cbfd8a408d49c20ab6cc"
+    },
+    {
+     "path": "Ego/911/Textures/911_Badge.png.import",
+     "size": 672,
+     "sha256": "9abc8289815635c90af534fe1eece423848827531a9cb525b6e70acb0a24b70f"
+    },
+    {
+     "path": "Ego/911/Textures/911_BadgeNrml.png.import",
+     "size": 683,
+     "sha256": "e3bedb304232b40b08a50ebfabd779556171828f39932970aed00abed78c70fb"
+    },
+    {
+     "path": "Ego/911/Textures/911_CarbonNrml.png.import",
+     "size": 686,
+     "sha256": "9ee601addab8affe7b1f43c26533e943e78ffc1177e882719b0b2ef4c5786b79"
+    },
+    {
+     "path": "Ego/911/Textures/911_Gauges.png.import",
+     "size": 675,
+     "sha256": "09355b16fa8ed18b019ece49d98df71f32ef9f509548068e2e7dcbe4f0a92003"
+    },
+    {
+     "path": "Ego/911/Textures/911_Ground.png.import",
+     "size": 675,
+     "sha256": "4f86a9339f4ba793c884daabdb499e0f5fc29a743fe47f2dd653b517d09ca23e"
+    },
+    {
+     "path": "Ego/911/Textures/911_LeatherNrml.png.import",
+     "size": 689,
+     "sha256": "c1a2738d1b35a3679a10ed5f948ab6c964fa19bcfefc99cec7bdf7373885940a"
+    },
+    {
+     "path": "Ego/911/Textures/911_PlasticNrml.png.import",
+     "size": 689,
+     "sha256": "0cfb4421e15a7751c89c7c91a0ff4ced00e4053ac55efe2f479fef137c12ef6e"
+    },
+    {
+     "path": "Ego/911/Textures/911_RimNrml.png.import",
+     "size": 677,
+     "sha256": "533304a31d454570f4c3f6e9e1da0f0335e816e9c75d293737e8762567fe1a93"
+    },
+    {
+     "path": "Ego/911/Textures/911_RotorNrml.png.import",
+     "size": 683,
+     "sha256": "72b63860fa4f85741df9ec72376df67a4a3a21f2b66caa3be7da6974e050aecf"
+    },
+    {
+     "path": "Ego/911/Textures/911_RotorRough.png.import",
+     "size": 686,
+     "sha256": "6b04202bdd02afd5ea243ef8cf8880fc6461fd55a42cebfe0183342b91fa1829"
+    },
+    {
+     "path": "Ego/911/Textures/911_SeatbeltNrml.png.import",
+     "size": 692,
+     "sha256": "37aac471a0ca8fb5bb295280c7a8543daa873c2908bab6df9651fed69001f3e7"
+    },
+    {
+     "path": "Ego/911/Textures/911_Symbols.png.import",
+     "size": 678,
+     "sha256": "e384daca7e3b0c75e3997e1c390aeffaeaf614734d16bdbe9ba0f15b4512ba87"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/911ts/preview/spin_00.jpg",
+      "size": 41004,
+      "sha256": "184f87253e6ec7672f1965b74df9f504eb4eff0192ba39518b4b9781a944ae21"
+     },
+     {
+      "path": "models/911ts/preview/spin_01.jpg",
+      "size": 41807,
+      "sha256": "836f5194516b95a835bf645b533628414318dabbaae4022089a22b45d561ed3a"
+     },
+     {
+      "path": "models/911ts/preview/spin_02.jpg",
+      "size": 42873,
+      "sha256": "827bee749ccf9da17bb2f7f7a3c5c1621d53934678bb9229c840d210b9402765"
+     },
+     {
+      "path": "models/911ts/preview/spin_03.jpg",
+      "size": 43698,
+      "sha256": "4a9a2afccbffbd23eea8505df1d5b2a6dc9b511ad7895802954f6ba9f09312ea"
+     },
+     {
+      "path": "models/911ts/preview/spin_04.jpg",
+      "size": 44031,
+      "sha256": "bae1e63c39697fffa9d10021c5c63841bbea588f92193b6c89c785358d0c68e9"
+     },
+     {
+      "path": "models/911ts/preview/spin_05.jpg",
+      "size": 44135,
+      "sha256": "3c135f181c7e63639aee6c4fd2d3df541b3b691f5ad27eead0010448d8dc0de2"
+     },
+     {
+      "path": "models/911ts/preview/spin_06.jpg",
+      "size": 44326,
+      "sha256": "a721750380681bfc492d705092836663bd0b8cf53a2f482e9e683f53e03cf523"
+     },
+     {
+      "path": "models/911ts/preview/spin_07.jpg",
+      "size": 44147,
+      "sha256": "78db5c4954a0ebed17e0b95089506d3b4efc9e9b0e3f96bfc3a7539aa51758ed"
+     },
+     {
+      "path": "models/911ts/preview/spin_08.jpg",
+      "size": 44361,
+      "sha256": "25efda45c1d2287e515aa08d045dddc77862bf8b869a48623956ec03d336bfd1"
+     },
+     {
+      "path": "models/911ts/preview/spin_09.jpg",
+      "size": 44453,
+      "sha256": "cd80b28396a868699e56e51da34fa96c285dcc29f2db1287c5913101af8db1ff"
+     },
+     {
+      "path": "models/911ts/preview/spin_10.jpg",
+      "size": 44914,
+      "sha256": "d1ecbb549cdf7c538d7497f70742f9f63b5026150eab4bd9cd4ec0ba9aa1dcc9"
+     },
+     {
+      "path": "models/911ts/preview/spin_11.jpg",
+      "size": 45544,
+      "sha256": "6341f1637048a77d814a1f074c399617d33ad2ed8266ed60a90f195e3804ee8a"
+     },
+     {
+      "path": "models/911ts/preview/spin_12.jpg",
+      "size": 46493,
+      "sha256": "17a23f7fbec2565e9d11642dca436c68c456b45d1b66bda8a511cb98ab47ae13"
+     },
+     {
+      "path": "models/911ts/preview/spin_13.jpg",
+      "size": 46932,
+      "sha256": "fbaf22ca38cb670d990990ee73f15c3dabe3c642b702fc82088106cc4a0eba2c"
+     },
+     {
+      "path": "models/911ts/preview/spin_14.jpg",
+      "size": 47663,
+      "sha256": "b83b0865f1d8ad597c5efb479f89cf3435cb0e8cf6666b6a8961503254dfa26c"
+     },
+     {
+      "path": "models/911ts/preview/spin_15.jpg",
+      "size": 48202,
+      "sha256": "b42bfa3eb1fb789271bd57a61aa09bf92be3daa84d3f294a8da9dc25417d6810"
+     },
+     {
+      "path": "models/911ts/preview/spin_16.jpg",
+      "size": 48237,
+      "sha256": "d12dcabdfdd8ea3a6a91ed7bc0362db70803e2094128245e149cc527c9bc6828"
+     },
+     {
+      "path": "models/911ts/preview/spin_17.jpg",
+      "size": 48214,
+      "sha256": "4224abd7ef3cc28db1bfef03074eda565a67d3ca9cdc32f7c17fe3deaffb8660"
+     },
+     {
+      "path": "models/911ts/preview/spin_18.jpg",
+      "size": 47967,
+      "sha256": "c29c2ddfb8c9439a9e75b7784751abdf608ea0ed99e252385be051f6b87c2fe2"
+     },
+     {
+      "path": "models/911ts/preview/spin_19.jpg",
+      "size": 47363,
+      "sha256": "e3b4f2bc5f14251a8d40cac092153fbbf53eba2bf627b7817c02ac705dccfa83"
+     },
+     {
+      "path": "models/911ts/preview/spin_20.jpg",
+      "size": 47068,
+      "sha256": "518f53ead7269e0490093cca6843c44ebb7465579dfc0df24b7a4737e6a27dbc"
+     },
+     {
+      "path": "models/911ts/preview/spin_21.jpg",
+      "size": 46553,
+      "sha256": "f789c4d7ed1fa42a216d08adaa610544865eb0279b979445e44401f123206d8f"
+     },
+     {
+      "path": "models/911ts/preview/spin_22.jpg",
+      "size": 46236,
+      "sha256": "f6f29a9e7ad84782b5db0822f485ed649009d9f706465122df56999a4b58c8d7"
+     },
+     {
+      "path": "models/911ts/preview/spin_23.jpg",
+      "size": 45714,
+      "sha256": "c0a393985f120d97d80646bec884f03379dda77ce8789d5169749567a5a664ca"
+     },
+     {
+      "path": "models/911ts/preview/spin_24.jpg",
+      "size": 44809,
+      "sha256": "d88bc102c03a5bef671fca97fdfb56f9ad9abbf709f99a5a6987b108304c59bc"
+     },
+     {
+      "path": "models/911ts/preview/spin_25.jpg",
+      "size": 43650,
+      "sha256": "572cb126606c6a0c4311b0aaa4c848bc00652d0eb2ea41dc4d62522b913a055e"
+     },
+     {
+      "path": "models/911ts/preview/spin_26.jpg",
+      "size": 42279,
+      "sha256": "529f83c75aa52612f3c2b5682627059ff53b31a7ba14b0a6f6a6f3b48162fd35"
+     },
+     {
+      "path": "models/911ts/preview/spin_27.jpg",
+      "size": 40258,
+      "sha256": "d3e397bcff7b4664c0f6a87c38a78c79070bfdcdff004817d35e1ac31d272f31"
+     },
+     {
+      "path": "models/911ts/preview/spin_28.jpg",
+      "size": 38338,
+      "sha256": "99b7ebde6a0e46256ba4c760bf89a4cb708a9590d3f683ac4e5de51fc17e94d6"
+     },
+     {
+      "path": "models/911ts/preview/spin_29.jpg",
+      "size": 37180,
+      "sha256": "3d864a5ae58a75ec1b7b2be1213369589d57d7ac2129a65c1889b1191787b979"
+     },
+     {
+      "path": "models/911ts/preview/spin_30.jpg",
+      "size": 38124,
+      "sha256": "0b68b2fd7cd1cc7e72c1bb0a53bd9c696796a0ac1167cb3407471432c0db4cd6"
+     },
+     {
+      "path": "models/911ts/preview/spin_31.jpg",
+      "size": 40122,
+      "sha256": "2b4ea1672fba4359472dfed9806ab0ac4c773d0cae8525812db5484177db3705"
+     },
+     {
+      "path": "models/911ts/preview/spin_32.jpg",
+      "size": 41927,
+      "sha256": "85b36166a53885d9656a688dc3b427283c57767ad1322536c3087a446d90894e"
+     },
+     {
+      "path": "models/911ts/preview/spin_33.jpg",
+      "size": 43843,
+      "sha256": "5ad1821be4fd1d70712ae0e6ec40e8d83a156e9a496fc9b5c7d1aa6b9401b9b1"
+     },
+     {
+      "path": "models/911ts/preview/spin_34.jpg",
+      "size": 45245,
+      "sha256": "7b81f9e65a3ba14bee09644e3700e3788010fd3f4bdfb378aebf997c71d33d04"
+     },
+     {
+      "path": "models/911ts/preview/spin_35.jpg",
+      "size": 46216,
+      "sha256": "a3b68033e9a1657a92c30a5ee8c83401c6062943ee1383c3c25b87b2ccdd4dd5"
+     },
+     {
+      "path": "models/911ts/preview/spin_36.jpg",
+      "size": 46996,
+      "sha256": "3e7ac99cb5a513578e2168489b326ad94a979f8a075dcc2b803e81b2f34a6947"
+     },
+     {
+      "path": "models/911ts/preview/spin_37.jpg",
+      "size": 47740,
+      "sha256": "e4d189da9079f06a4fddcb25d69971aa378cf5f9f947196fd572231d2eb59223"
+     },
+     {
+      "path": "models/911ts/preview/spin_38.jpg",
+      "size": 48577,
+      "sha256": "034ce5c19964661292621e27f4a9f60d82b86ccc4328cbb4bec8384c8b19b7fc"
+     },
+     {
+      "path": "models/911ts/preview/spin_39.jpg",
+      "size": 48793,
+      "sha256": "21f842de5a90dbcb6bc11cb5af27da07c3cd4744b75b80eb077ddfbcf92f3e66"
+     },
+     {
+      "path": "models/911ts/preview/spin_40.jpg",
+      "size": 49179,
+      "sha256": "f751d2a216a3155cb693ffedb138aa4be3bad382321d9163bed51ceac2d0ac66"
+     },
+     {
+      "path": "models/911ts/preview/spin_41.jpg",
+      "size": 49345,
+      "sha256": "3fcc83597cd5072c92d5bb07e390ddfdcf71dc703e84917e5e6fa1dceb8f4764"
+     },
+     {
+      "path": "models/911ts/preview/spin_42.jpg",
+      "size": 49570,
+      "sha256": "9fef1882bda07080f9b558ebc0e5681c3995bfdcfc36451441d057610918ddb1"
+     },
+     {
+      "path": "models/911ts/preview/spin_43.jpg",
+      "size": 49745,
+      "sha256": "d8a01660cbe8b1618250e43387233cde01349d63c192033a64dce9448b151872"
+     },
+     {
+      "path": "models/911ts/preview/spin_44.jpg",
+      "size": 49612,
+      "sha256": "41ac55e0016884b1473407f1aa54244af752abe942b30f3e3125880f8c91409a"
+     },
+     {
+      "path": "models/911ts/preview/spin_45.jpg",
+      "size": 49532,
+      "sha256": "7d56d893c17ef0d97ec67755536191711fd422405505fdcc4d5a7a4c508de0be"
+     },
+     {
+      "path": "models/911ts/preview/spin_46.jpg",
+      "size": 49893,
+      "sha256": "222e947851e86e28a61591a0dade9b1c6614c824a3f88afac53bfb53d8af65b9"
+     },
+     {
+      "path": "models/911ts/preview/spin_47.jpg",
+      "size": 50120,
+      "sha256": "1668e20788937b77f4c4a6a21188ea78dc554c7f93bc77f668c6c8391f78d21e"
+     },
+     {
+      "path": "models/911ts/preview/spin_48.jpg",
+      "size": 50493,
+      "sha256": "1da288eb3c1b9b535405ed317844c2b00f97fb2ba756ab0476809df68b12b5ca"
+     },
+     {
+      "path": "models/911ts/preview/spin_49.jpg",
+      "size": 50747,
+      "sha256": "9b0ccecf49dd8318aa4f0d90c6618c99dc324e0067f7e4e7769ced8ffafed479"
+     },
+     {
+      "path": "models/911ts/preview/spin_50.jpg",
+      "size": 51009,
+      "sha256": "c6322822632f510ae2a81b7a559fce8c7e59321c6a107d3ee1045936ac82a134"
+     },
+     {
+      "path": "models/911ts/preview/spin_51.jpg",
+      "size": 51272,
+      "sha256": "617caadd251cdb535bcdd66dabcf9c5149ab41236bc90345a2ee62658fb48a66"
+     },
+     {
+      "path": "models/911ts/preview/spin_52.jpg",
+      "size": 51296,
+      "sha256": "6521e4077a13e4d9a0cdd7646ba53b3a790060d4e649a835bcb3d2d28c48978e"
+     },
+     {
+      "path": "models/911ts/preview/spin_53.jpg",
+      "size": 50596,
+      "sha256": "d1d92e3ce7620a065eaa5d23df3f393041cae86c9c2d776e96faabad59b5a715"
+     },
+     {
+      "path": "models/911ts/preview/spin_54.jpg",
+      "size": 49761,
+      "sha256": "6e037202048ea31a506b25d4383032e6cb3a792ae7ad41cd787a79c3d33a3b36"
+     },
+     {
+      "path": "models/911ts/preview/spin_55.jpg",
+      "size": 48891,
+      "sha256": "f7606e877d7af7a7c17e0478f47c3403b9b831688abe293c83fa5dde64ee8cdd"
+     },
+     {
+      "path": "models/911ts/preview/spin_56.jpg",
+      "size": 47400,
+      "sha256": "42cfca9d0e00671a6ddd98c483d7017460178edab1b0922d260757b1d8cfc487"
+     },
+     {
+      "path": "models/911ts/preview/spin_57.jpg",
+      "size": 45955,
+      "sha256": "fd3dbde47adfc89c5ff0b2b5f40ee28561b29056b667084a371cab2773d7b392"
+     },
+     {
+      "path": "models/911ts/preview/spin_58.jpg",
+      "size": 44410,
+      "sha256": "1ca5d9528f836f8f450b02a0b21905f1e24369ceb3445f7cbeb3be7e399f0e36"
+     },
+     {
+      "path": "models/911ts/preview/spin_59.jpg",
+      "size": 43675,
+      "sha256": "b3f87101f45f5b36db7a6754bac12dbb023bb6ebb41305cb5c2eb8614468b58f"
+     },
+     {
+      "path": "models/911ts/preview/spin_60.jpg",
+      "size": 41970,
+      "sha256": "23cdeea084298db3bd878dec50d438ff97344264af47338d9cc109eae53a3b2c"
+     },
+     {
+      "path": "models/911ts/preview/spin_61.jpg",
+      "size": 39716,
+      "sha256": "45cb300dbd88cab35d4a3df1c6a35789a40c2b000514f96bbaf854c45a8a7337"
+     },
+     {
+      "path": "models/911ts/preview/spin_62.jpg",
+      "size": 37251,
+      "sha256": "926942ec8c92945ad1df67c4a3c69694351b84e44f8eab3db444ec102e6a101a"
+     },
+     {
+      "path": "models/911ts/preview/spin_63.jpg",
+      "size": 34120,
+      "sha256": "ca9277f7b5a3b9e572c3e611eff2c57bf5bbcccd0f001db9e24998d2483d7cfb"
+     },
+     {
+      "path": "models/911ts/preview/spin_64.jpg",
+      "size": 31744,
+      "sha256": "f80278f549b1f23a21a5b1f2de76ded4e9e2ec06c6e921d8a95106d86bbf922c"
+     },
+     {
+      "path": "models/911ts/preview/spin_65.jpg",
+      "size": 30292,
+      "sha256": "83e494b208311eafe7fba576148b14f20cf2050f21c7bbb8ba3e2ea90ffe1fa5"
+     },
+     {
+      "path": "models/911ts/preview/spin_66.jpg",
+      "size": 30138,
+      "sha256": "fc18b34bf1f35c2fbc4427b69f36b3d504ae9b32d9cf172d9afef8c8722465f6"
+     },
+     {
+      "path": "models/911ts/preview/spin_67.jpg",
+      "size": 31244,
+      "sha256": "3928920205f12bc0bcc877a5bb533a0c2b0353670e7a1829f1bd18cc024670fe"
+     },
+     {
+      "path": "models/911ts/preview/spin_68.jpg",
+      "size": 32751,
+      "sha256": "9fd91aaf26f7005f2bea90d5a0c0a9f91a53b82558e464b526d176e6e8494d7b"
+     },
+     {
+      "path": "models/911ts/preview/spin_69.jpg",
+      "size": 34736,
+      "sha256": "345f603354b27f7f097523f00036a4097b862c7b6d767dccdec19b6c41dc544d"
+     },
+     {
+      "path": "models/911ts/preview/spin_70.jpg",
+      "size": 36777,
+      "sha256": "1843563db3dab63d5b5a2f5bc15e28b5308c8d656a31a77ba19e66308d7134e7"
+     },
+     {
+      "path": "models/911ts/preview/spin_71.jpg",
+      "size": 38956,
+      "sha256": "f26508f8d9a6d8a24a068736c436a63ec463b2ad77494b92d818de5233e55bc9"
+     }
+    ],
+    "shots": [
+     {
+      "title": "大灯",
+      "path": "models/911ts/preview/shot_lights.jpg",
+      "size": 42032,
+      "sha256": "db4f484c525ea9f64be0ac5a2331b76f1f6432a889fc2fef3aaf8bcf8fddb476"
+     },
+     {
+      "title": "刹车",
+      "path": "models/911ts/preview/shot_brake.jpg",
+      "size": 47374,
+      "sha256": "c979f404fd93dbd4f082ee526d2a28563f4eaad1cb24577f7e964d69ea1aacca"
+     },
+     {
+      "title": "转向",
+      "path": "models/911ts/preview/shot_turn.jpg",
+      "size": 46388,
+      "sha256": "0fc0c89f3d693a03d442aaa5ceea9dce4e3dc17c3852d397c199832579e2bf6a"
+     },
+     {
+      "title": "倒车",
+      "path": "models/911ts/preview/shot_reverse.jpg",
+      "size": 44265,
+      "sha256": "5324d4ea8d1c511dd92d243cddcad97d9bcfa11f59eb8094ba4e379f6bbe85d0"
+     },
+     {
+      "title": "车门",
+      "path": "models/911ts/preview/shot_doors.jpg",
+      "size": 39194,
+      "sha256": "54156d88ed5973c05b419da302c62a1dd9441e92b0e46b34bb2f5d67a72bab5e"
+     },
+     {
+      "title": "前后备箱",
+      "path": "models/911ts/preview/shot_flaps.jpg",
+      "size": 54737,
+      "sha256": "62c27ce75c03f3657778d16d3213cc87fc507d3d0ecdb4bdcf167f88f1091e9f"
+     }
+    ]
+   },
+   "download_size": 6922054
+  }
+ ]
+}

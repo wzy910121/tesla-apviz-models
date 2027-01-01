@@ -1,0 +1,8 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "911_carpet"
+albedo_color = Color( 0.00592593, 0.00592593, 0.00592593, 1 )
+metallic = 0
+metallic_specular = 0.3
+roughness = 0.96

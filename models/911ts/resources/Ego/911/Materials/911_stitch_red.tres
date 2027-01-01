@@ -1,0 +1,8 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "911_stitch_red"
+albedo_color = Color( 0.0622222, 0.00740741, 0.00740741, 1 )
+metallic = 0
+metallic_specular = 0.3
+roughness = 0.8

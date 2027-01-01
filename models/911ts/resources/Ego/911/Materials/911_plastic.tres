@@ -1,0 +1,13 @@
+[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+
+[ext_resource path="res://Ego/911/Textures/911_PlasticNrml.png" type="Texture" id=1]
+
+[resource]
+resource_name = "911_plastic"
+albedo_color = Color( 0.00518519, 0.00518519, 0.00562963, 1 )
+metallic = 0
+metallic_specular = 0.4
+roughness = 0.72
+normal_enabled = true
+normal_texture = ExtResource( 1 )
+normal_scale = 0.75

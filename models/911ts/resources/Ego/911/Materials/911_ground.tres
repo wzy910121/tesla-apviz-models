@@ -1,0 +1,14 @@
+[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+
+[ext_resource path="res://Ego/911/Textures/911_Ground.png" type="Texture" id=1]
+
+[resource]
+resource_name = "911_ground"
+albedo_texture = ExtResource( 1 )
+albedo_color = Color( 1, 1, 1, 1 )
+metallic = 0
+metallic_specular = 0
+roughness = 1
+flags_transparent = true
+flags_unshaded = true
+params_cull_mode = 2

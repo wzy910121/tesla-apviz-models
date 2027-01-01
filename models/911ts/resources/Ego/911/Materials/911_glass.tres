@@ -1,0 +1,10 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "911_glass"
+albedo_color = Color( 0.00740741, 0.0103704, 0.0133333, 0.62 )
+metallic = 0
+metallic_specular = 0.9
+roughness = 0.04
+flags_transparent = true
+params_cull_mode = 2
