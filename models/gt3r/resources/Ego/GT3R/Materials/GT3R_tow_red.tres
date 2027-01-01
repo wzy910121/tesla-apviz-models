@@ -1,0 +1,8 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "GT3R_tow_red"
+albedo_color = Color( 0.13037, 0.0103704, 0.00740741, 1 )
+metallic = 0.1
+metallic_specular = 0.45
+roughness = 0.38

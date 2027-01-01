@@ -950,6 +950,951 @@
     ]
    },
    "download_size": 6922054
+  },
+  {
+   "id": "gt3r",
+   "name": "Porsche 911 GT3 R",
+   "version": "1.0",
+   "author": "wangzhenyu",
+   "description": "1:1 比例的保时捷 911 GT3 R（992，2024 赛车版）。外覆盖件与空气动力学套件 100% 保留原模精度，内饰极简化；完整保留原厂赛用红白涂装贴纸、赞助商标识、防滚架、大尾翼与 BBS/AP Racing 细节。",
+   "changes": "首个版本。",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
+    ]
+   },
+   "root": "models/gt3r/resources",
+   "pictures": "models/gt3r/preview",
+   "files": [
+    {
+     "path": ".import/GT3R_APRacing.png-02bc7bdd677640be9d25868de265d649.stex",
+     "size": 15343,
+     "sha256": "2f37738a7285fc0fce01999648423c728a96d5fa26c9c8fe6c45fe052a497a21"
+    },
+    {
+     "path": ".import/GT3R_BBS.png-e9b8d8940ecc868e13732b840a509e99.stex",
+     "size": 33462,
+     "sha256": "795cd5c8dfb664c8f4db5479ed8fa5bb3f485c1cb2de91336899fd3d25a99537"
+    },
+    {
+     "path": ".import/GT3R_Badge.png-d998dcffd24a0fe18d0653689dbaf945.stex",
+     "size": 48656,
+     "sha256": "affec3b09097af27286bb9735b1747531498d1c5c6036988d21bb8bb6f66f6ef"
+    },
+    {
+     "path": ".import/GT3R_BadgeNrml.png-3f07ce241928dbbec0b89c0c391ae0fb.stex",
+     "size": 76830,
+     "sha256": "d39112af8a2ed0a46d0cfe61cf60fb3834dc804eb1cb8c6f526130df2e174c6f"
+    },
+    {
+     "path": ".import/GT3R_CarbonNrml.png-58ad51ab45ef1837738e27bdc6c46ea3.stex",
+     "size": 76346,
+     "sha256": "932068a5d2a342b0e80b952248dd575a732255456e630c6474f83818a16e09cc"
+    },
+    {
+     "path": ".import/GT3R_DecalGT3R.png-418d079da9c9a4bc37525a5477087d5b.stex",
+     "size": 50130,
+     "sha256": "f19d6b92efca3a52c27b74eb2050637748cb6cf547b47f0a5eeb0b8f6cd21a81"
+    },
+    {
+     "path": ".import/GT3R_Ground.png-de529267a3033a4f77568fc9024ef770.stex",
+     "size": 5475,
+     "sha256": "df8f7223c88e6e06b58c4db4bcabc768347de681e9701b72c5c087991d4ef5cc"
+    },
+    {
+     "path": ".import/GT3R_Livery.png-f158d72a7cad61e0349b109a02993d52.stex",
+     "size": 284756,
+     "sha256": "92f6e0bc21dbba9d7f6d74f044aa0589f6bcedf788e5bf7e084327295c79ab45"
+    },
+    {
+     "path": ".import/GT3R_PlasticNrml.png-492b636473db3471373b701bde21516a.stex",
+     "size": 141620,
+     "sha256": "c5509e4af5b24942ded15009d1a3d8822a0c9dac54fc15134fb137d097e64f9b"
+    },
+    {
+     "path": ".import/GT3R_RotorNrml.png-77699dfa026de68b80919d8f54fb11b7.stex",
+     "size": 17937,
+     "sha256": "359b2a38611aca1e59147251c155f1d2654f75e08d50b67cc64e12278cd12074"
+    },
+    {
+     "path": ".import/GT3R_RotorRough.png-783af6984fa5e859544a9fdc39bcf16e.stex",
+     "size": 12619,
+     "sha256": "7a27ffb3006871db2919cf202ae3ba3fbb617490e9bdfeb23da2112d26a0824b"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 42682,
+     "sha256": "4d67c8fc18078afce535d9c9494d9cce2d08ba9838d774d4d83a8120c6047829"
+    },
+    {
+     "path": "Ego/GT3R/FGT3R_Brakes.gd",
+     "size": 219,
+     "sha256": "2218802eb813d3daad87e727fab3fa7207c5f71154215237d47c4bb8fc6398dd"
+    },
+    {
+     "path": "Ego/GT3R/FGT3R_Brakes_F.tscn",
+     "size": 1398,
+     "sha256": "ee1476eb0639bfdf030f84250920a3a210784059dae5785650f5ede48a7385eb"
+    },
+    {
+     "path": "Ego/GT3R/FGT3R_Brakes_R.tscn",
+     "size": 1398,
+     "sha256": "ae84034cda1892a03213f6684512c9c3ec31df36f710aa81e7fa2b836d10a19b"
+    },
+    {
+     "path": "Ego/GT3R/FGT3R_Wheel.gd",
+     "size": 384,
+     "sha256": "2e8f9fa57b71df8e593a28824c79b5d8b0558de78ba2de174dfc4f0ea4c2aedb"
+    },
+    {
+     "path": "Ego/GT3R/FGT3R_Wheel.tscn",
+     "size": 2123,
+     "sha256": "980dcbc3aaa60bf4ab7137bdefa94fa2c72c3b720a95d8e8a12b8e7077d34b20"
+    },
+    {
+     "path": "Ego/GT3R/GT3R_RearFog.shader",
+     "size": 205,
+     "sha256": "828d7dbda7705d0692e13600f5136842437f67589f3c0448534ee876379f65f9"
+    },
+    {
+     "path": "Ego/GT3R/GT3R_RearFog.tres",
+     "size": 204,
+     "sha256": "5f95c4e5b3b4f23f96a8e209ce0bfe8d20e9c54efed55c06b584f2340f29e2e6"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_badge.tres",
+     "size": 456,
+     "sha256": "099550e2adfd90f44a9f302f861214b1eb966a6737ae018e4869ad893d0103c7"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_caliper.tres",
+     "size": 218,
+     "sha256": "db8c60c9f7facd08d78acf8775254b74613ef49ae9f024dfa2fe2ce03149088d"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_carbon.tres",
+     "size": 383,
+     "sha256": "f0c9c9f7cd3416c0d7fa4825b9e940880378947652839064c7f3d8e046bd6639"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_chrome.tres",
+     "size": 211,
+     "sha256": "c107659d175324bba369a882656d6b3132686881972849ceedb07f818bbe9e05"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_chrome_dark.tres",
+     "size": 219,
+     "sha256": "c9bfa2c9ef346e45076804e26a324f41bf4b0593dd6623fa3f9d7255804e3470"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_decal_apracing.tres",
+     "size": 395,
+     "sha256": "02c3e44656a324c500306abe3ea8f9a6d2c63b50ee2967682ecd8a48f96faba6"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_decal_bbs.tres",
+     "size": 387,
+     "sha256": "c2d58d34f6ea1fe887d6ca316daab9c02fc0eb90f0e55bb302e7a05b4307e841"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_decal_gt3r.tres",
+     "size": 396,
+     "sha256": "fb1fab34d0f8d6f2c47ab550a62aa25be4f4e4b3c4b269523b51bf76448bddca"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_emit_amber.tres",
+     "size": 221,
+     "sha256": "3cbafbd17fc35bd7fde1194d397794748e91603c4db6a5af2f3f7d074643cec1"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_emit_red.tres",
+     "size": 219,
+     "sha256": "f3349ee148a7bce4fce60c887486c02e0be2d21a9e7f27bea0737e0d6d67b75b"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_emit_white.tres",
+     "size": 221,
+     "sha256": "b1bf4f50edb7264c92901383284550b1630b21c263dbb2ef3f4f647d05316342"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_glass.tres",
+     "size": 266,
+     "sha256": "a0718f41b9c42b89337c0b416d54056b65a20832b50d54b25227f186e28fdf51"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_glass_clear.tres",
+     "size": 268,
+     "sha256": "73efe0754b5c06fe23a993de656936082b5e15e38ac80cd85e0948546f017a12"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_glass_red.tres",
+     "size": 268,
+     "sha256": "42d24f9af8ad2e8f6321bd983edd96427eb69298fe3a5ac7f9c6f247a55a9fd2"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_gold_hat.tres",
+     "size": 217,
+     "sha256": "5c0c97e6679889727fb0074fdfc2fbb26167cd6f11114b328f9b0ea8034d71ac"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_ground.tres",
+     "size": 370,
+     "sha256": "9656efc9042ffc071a4fd282c95cac9a52ddf5fa3c6033862e47792daea75b61"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_interior_dark.tres",
+     "size": 223,
+     "sha256": "e7ecd67bab4f6d05741fd3a625c060866f5f517e291370a936b8d92c6c2f84fb"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_lens_amber.tres",
+     "size": 266,
+     "sha256": "2cc84c282e77b23e18c3e4a004b16d2163aa24323e79f12f1aa96a64d2c11184"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_livery.tres",
+     "size": 391,
+     "sha256": "9f3560567fbeed02aab55088d7f5128d2e4ca7cd19f550d32efeb21bc09f1177"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_metal.tres",
+     "size": 215,
+     "sha256": "adf978c9e9ab31871ebfef91215832475052f7d2d6d52d84020db9f6cd68b266"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_metal_dark.tres",
+     "size": 222,
+     "sha256": "9dcae69be83852b9e9237946fb5206c4cc0f2a5e07d0f8eb122e91c24789c691"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_mirror.tres",
+     "size": 211,
+     "sha256": "d2ce24de8a7b74c5ae1f4579fb0d7361d55d65c512c882767d3dc50f440023e6"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_paint.tres",
+     "size": 205,
+     "sha256": "6f20ba6d00274e481f4fceaf9ddf8879de8762d61c708b63a79722c652eef771"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_paint_dark.tres",
+     "size": 222,
+     "sha256": "cfaaee9ba78224102832e7317cb5f43195e1b94e48b255212cf7b93a355a4305"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_paint_secondary.tres",
+     "size": 227,
+     "sha256": "4edd4b03c39064fffceee498a3ab2dee0c1ab1b72ada6f6dd7070e881d9a7d5f"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_plastic.tres",
+     "size": 382,
+     "sha256": "3c91c0e201a826b8e0ca346947427c2a10b50f65cb802d39689c42526955303b"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_plastic_gloss.tres",
+     "size": 225,
+     "sha256": "7b9df603f7fef799063cc04bd3fa12a6d220f2e51bae02e39367267bc0b13891"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_reflector.tres",
+     "size": 214,
+     "sha256": "ecf9ba0b9b5c6b741588624ba94b8a3cafbddc40d6cea663fcea22e67f9b22c4"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_rim.tres",
+     "size": 212,
+     "sha256": "15f8a663283ec571f88a1033c8490fe19a609a335dc5d49dc14267579c1ae8a1"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_rollcage.tres",
+     "size": 219,
+     "sha256": "a3a7f8cfadadb513fef5ebd915822e752c5ff52ee7c5cf92fdcf45cae2b0f227"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_rotor.tres",
+     "size": 508,
+     "sha256": "b5f87fe13719813cc6b95af2c6c34012efd22fe0416a88994aaed0852aaae9dc"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_rubber.tres",
+     "size": 217,
+     "sha256": "89b5960d64fdf2785b8dcf1f19f0384103c08374d1227bb302b8dddf9ab69a25"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_tire.tres",
+     "size": 216,
+     "sha256": "16ea59c700d38a56dea0e23f4b9aef212c8682d3fa194fbb08e609e2ccc1d14f"
+    },
+    {
+     "path": "Ego/GT3R/Materials/GT3R_tow_red.tres",
+     "size": 217,
+     "sha256": "6ada0f6814235f9ddfbdccc587c81c0a4dc82dc6c1f2855d5e468d20944e9f43"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Body.mesh",
+     "size": 2467291,
+     "sha256": "52f31a7036bc499943367f101f76e79b3a340f9bb4d4b6c1ad68b21d741f6587"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeAll.mesh",
+     "size": 50930,
+     "sha256": "1a151d11b7d1944becaf11defe6475d540f1245d9cc42dbd817c4225751da442"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeCenter.mesh",
+     "size": 20930,
+     "sha256": "82c3c6f6372c87f055bd4efed03576d13c4768ff6ad5367816437444b72beb43"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeFL.mesh",
+     "size": 57660,
+     "sha256": "f6125faca33c9bfbf45e8445bcf39e4e1573b51881418e5be93bab7477cec7b9"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeFR.mesh",
+     "size": 57544,
+     "sha256": "701818fb2fa5c561b74b86fa141c3aff98691efadf817b6854d5094efe83d07b"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeL.mesh",
+     "size": 15686,
+     "sha256": "9a02541973a8a770d970f932cc39d82635c48533d2e4b76ce478de18a7028110"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeR.mesh",
+     "size": 15686,
+     "sha256": "58869302cf6533481fbaf3e511923c8ae2937c78ebcaeb1463b0f6e7e65832c3"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeRL.mesh",
+     "size": 57844,
+     "sha256": "72a42931b4c68c0ea4a099b6334e26da7afa0bc3c22d0b1b2796a36aed8d3e0c"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_BrakeRR.mesh",
+     "size": 57816,
+     "sha256": "df1a4834639d7459b538b13d0c6def8f9d07e981b68b0be878e7f20d11437556"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_DoorL.mesh",
+     "size": 132085,
+     "sha256": "feff4ccc302f2f71d2e1180f7a2d1815c7406b68edd543e5ede8796d34a1c2a5"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_DoorR.mesh",
+     "size": 134109,
+     "sha256": "964f7cb279c5a152bb3fe9dca2d2f6e0be14d3aabc4c50db22a0fe0f2b2eafc3"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Drl.mesh",
+     "size": 48364,
+     "sha256": "98d8642cd1d50e1ab0e701b108bd755ab0f864b5c075cbca20d8bd78c1955c7c"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_DrlL.mesh",
+     "size": 24484,
+     "sha256": "8f85a07c6c8437fb1bae4abcd305140eaa8cb4f7b1c2d020f89a68a45f62f2d1"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_DrlR.mesh",
+     "size": 24484,
+     "sha256": "cad34234897ce87a6d94789a4ef609871cd17ad5b40c65ceaee7543b14f65932"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Empty.mesh",
+     "size": 681,
+     "sha256": "84494756338d46a835dfdd1571d4b2eaf96f81caeae4c7a9cbddc7d85d9c9600"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_FogRearL.mesh",
+     "size": 20930,
+     "sha256": "4a65a36f96a2b4a9b6b9dd4ca042bdc4dc675f12d0d9350058fd2ef486935012"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_FogRearR.mesh",
+     "size": 20930,
+     "sha256": "4a65a36f96a2b4a9b6b9dd4ca042bdc4dc675f12d0d9350058fd2ef486935012"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Ground.mesh",
+     "size": 708,
+     "sha256": "f864dfcf2c4288b90eeafe8726012dfd411c50a2758f68412381b9b008ddf5d6"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_HeadlightL.mesh",
+     "size": 21436,
+     "sha256": "4aef7bf709db2b3eb65db64103d3d889ebd7656e42df056aad4deb0b69e7593d"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_HeadlightR.mesh",
+     "size": 24928,
+     "sha256": "e96c2e311ae9d797c6040035df3bd14b27aab50c640d60bcde811bf5b2cd1ad1"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Headlights.mesh",
+     "size": 45760,
+     "sha256": "b07d21ed5e87c3e40fbd12bc5cd494c78228229651bc2b4ea6f8f1d4c8480571"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Hood.mesh",
+     "size": 222289,
+     "sha256": "d659277783d847971c100677369c815e467518823556446ec42efd67be49fabf"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Interior.mesh",
+     "size": 24739,
+     "sha256": "7776d8a610eccd3b1c76dcdc19bfb9e76c53620d31e785243a4e5d952f26ee0e"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_ReverseL.mesh",
+     "size": 1864,
+     "sha256": "5b1596c2dc6470a283e4a8529286de5e4b985c17a31889bf2f7974684010d2a7"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_ReverseR.mesh",
+     "size": 1864,
+     "sha256": "a01d3fe258e1983c11f2f097f9242e31389f104da6aa71d1a85ad8a1fdcadade"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Tail.mesh",
+     "size": 25922,
+     "sha256": "63c4a66de05a2762616018b9b0c3ab7c9af86e61d08b207ab3c56f13b5bc69f2"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_Trunk.mesh",
+     "size": 178313,
+     "sha256": "b45a29cb6e95f7afe799ad174dcb885c4ddc438455c8aa77fc7e2d6deb595c19"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_TurnL.mesh",
+     "size": 6844,
+     "sha256": "0eee314e00ef19ac431737e22e94baec3c14544806e588a7a11e31315c4ffda9"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_TurnR.mesh",
+     "size": 6844,
+     "sha256": "1ab8a471914dd66a34309725ebda59472782f3e8a89b872fde75f798a1d6f36f"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_TurnRearL.mesh",
+     "size": 7876,
+     "sha256": "aafff8b370659979086421527675c9e701b0397ca8eb1e46fd187d392b099df1"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_TurnRearR.mesh",
+     "size": 7876,
+     "sha256": "864f84f2b5e15f79dbf4bc7d989dddc95ee1613aabd4a7ed31aba5559bb84369"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_WheelFL.mesh",
+     "size": 116226,
+     "sha256": "b971f4d80592ccf04e3deb585e42e30fceb6805605c45edc10a3bc7fd3943b6c"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_WheelFR.mesh",
+     "size": 116006,
+     "sha256": "fa16df032c8a5185eba3da85c2184b81a44fed3388f378e9f7be9365273bb81e"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_WheelRL.mesh",
+     "size": 116130,
+     "sha256": "0d0a2f47ee06e216d36a2fb5805125fb9de8805c7c452b1e3122968bf99ce02c"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_WheelRR.mesh",
+     "size": 116102,
+     "sha256": "afd900971375cbe6376b20b2a267ef8ec4476484e36297b4b15f8d7fcdc87c4c"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_WindowL.mesh",
+     "size": 16387,
+     "sha256": "521f8ee0294019d6f4b8fdd3e0df5d5a8eb4be34483def196442d84e62bfbfc1"
+    },
+    {
+     "path": "Ego/GT3R/Meshes/GT3R_WindowR.mesh",
+     "size": 16387,
+     "sha256": "e5f2d882645fd0ee19215a36af498bd49bb88957df62627969a5051a3d5a0459"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_APRacing.png.import",
+     "size": 685,
+     "sha256": "d056c5c7d619878f8f6ef057360e01009fe620de9de77fbe11bdb4de75282d85"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_BBS.png.import",
+     "size": 670,
+     "sha256": "4f15b1a304b327311f447359e580b5a1c756f4b65f4da5e3886a6d7580e9cf02"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_Badge.png.import",
+     "size": 676,
+     "sha256": "a85f9b972f7b46ad9c3d96f186c52a4fa75f4680fbe73d4cb5550f352f64cea8"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_BadgeNrml.png.import",
+     "size": 688,
+     "sha256": "27714cb90f8de0a689c9a8a2bf1f1221ace13860992cb3959a411dc6327aa6e0"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_CarbonNrml.png.import",
+     "size": 691,
+     "sha256": "85a7847887fc37e411f9853b2e7e22e4c0e33eeda241a3ed6291bb372adc783e"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_DecalGT3R.png.import",
+     "size": 688,
+     "sha256": "b30cb7bf8b36dfcbe32a7425c325ae363d0e383b69e8cf61a117137b1f62f862"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_Ground.png.import",
+     "size": 680,
+     "sha256": "7eba8a0e6265634cd4d31d544af7f24b686307c8fe62111aa008b420ea306577"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_Livery.png.import",
+     "size": 679,
+     "sha256": "b3126f77ad9513f7cf20430de7ec68ccbc0306e63498242c56d4e170c0245f0d"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_PlasticNrml.png.import",
+     "size": 694,
+     "sha256": "64f0edb99873c937da9b1bd51ddde120c4cbf37896d7c9858de71cdb41f080bf"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_RotorNrml.png.import",
+     "size": 688,
+     "sha256": "353de5d27744617259a5c0f0806c749bf139b5bda61e41b0b36ddeff790eaa49"
+    },
+    {
+     "path": "Ego/GT3R/Textures/GT3R_RotorRough.png.import",
+     "size": 691,
+     "sha256": "597f12faa3b378802beba98639845b6dcaa3fbd8555fd55c1b44071538310cf4"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/gt3r/preview/spin_00.jpg",
+      "size": 44767,
+      "sha256": "bea75a88cbf9a8784382cb2edbd20fe03bad2c7c5e2d3afd8dc71b8a6601ed16"
+     },
+     {
+      "path": "models/gt3r/preview/spin_01.jpg",
+      "size": 45402,
+      "sha256": "30d31802829f5f92d0ae4fbae021c5cbb723415239d1ec2ca9bea9ec3ca6b71a"
+     },
+     {
+      "path": "models/gt3r/preview/spin_02.jpg",
+      "size": 46108,
+      "sha256": "88b2f0437dbf1fc954f2791100ce44f88b18bd361878698ad298f9b0bbab17a7"
+     },
+     {
+      "path": "models/gt3r/preview/spin_03.jpg",
+      "size": 46521,
+      "sha256": "ff58572b7ed7041d104e37bc7d64636c2ca4d44740231de58cd4c0e37ebdfc96"
+     },
+     {
+      "path": "models/gt3r/preview/spin_04.jpg",
+      "size": 46313,
+      "sha256": "b6e9414f267d192c2b45934554ed36839c5b08e7ebeb7f84643338841420774b"
+     },
+     {
+      "path": "models/gt3r/preview/spin_05.jpg",
+      "size": 46312,
+      "sha256": "befc233bd77d823b1687e0121f36018df3b22207ad77b90bfc3e94915feea01a"
+     },
+     {
+      "path": "models/gt3r/preview/spin_06.jpg",
+      "size": 46227,
+      "sha256": "91c85e2db4839f2b15c2b5eb3395013ef7b6bbe98385f1a123c76d7f3f47a7f0"
+     },
+     {
+      "path": "models/gt3r/preview/spin_07.jpg",
+      "size": 46476,
+      "sha256": "9b35ddcac6067db7845ed3abc21bb41b4610de677ba25de9b39de9b4891f4eb0"
+     },
+     {
+      "path": "models/gt3r/preview/spin_08.jpg",
+      "size": 46576,
+      "sha256": "789e0126e62f43445e7f507f3946badadb93f28e091b252390f2d561f2c3b62d"
+     },
+     {
+      "path": "models/gt3r/preview/spin_09.jpg",
+      "size": 46502,
+      "sha256": "fa4ce119a9184cf1ec7f786b80fff55341ffd2f2b938a5a8f6ab8d2996cadca2"
+     },
+     {
+      "path": "models/gt3r/preview/spin_10.jpg",
+      "size": 46778,
+      "sha256": "3a437b08d2e9990eb17fc0b5dbac90812c968217780facd07744a0b0ed37b824"
+     },
+     {
+      "path": "models/gt3r/preview/spin_11.jpg",
+      "size": 47134,
+      "sha256": "087a958dcd23138fac780eff3824011a9d290b346c6bd807353710920eae3a31"
+     },
+     {
+      "path": "models/gt3r/preview/spin_12.jpg",
+      "size": 48221,
+      "sha256": "23cc8457433c0f03b067d86d61c247389dbe3373f024bd5d54ab4fd854ccbc54"
+     },
+     {
+      "path": "models/gt3r/preview/spin_13.jpg",
+      "size": 48839,
+      "sha256": "d2fe6e6246c2842ac4db09647fefd4d4a7055d2f03289afc64373f4ce07510ed"
+     },
+     {
+      "path": "models/gt3r/preview/spin_14.jpg",
+      "size": 49431,
+      "sha256": "461558d5cc179da19125c56a31fc8c14532b35ab2abd5561dcb610ed3acb7e75"
+     },
+     {
+      "path": "models/gt3r/preview/spin_15.jpg",
+      "size": 49654,
+      "sha256": "687612242af0850ac969a8c304ba7d63355e48eb95314997c8f83b42cd68a2c5"
+     },
+     {
+      "path": "models/gt3r/preview/spin_16.jpg",
+      "size": 49963,
+      "sha256": "6b57ade236b1c0bd4f4dd4d3e8b58c13a5361cfd7f6e2376dd41381236e18995"
+     },
+     {
+      "path": "models/gt3r/preview/spin_17.jpg",
+      "size": 50073,
+      "sha256": "ce7ec0f5cab71ee1811d73e657fedf703c7edd07816627774386c344b09af6b9"
+     },
+     {
+      "path": "models/gt3r/preview/spin_18.jpg",
+      "size": 50492,
+      "sha256": "e36bb822a251b2bd7ca93d3ee7a3ea6adf78f46286dab11c09fe1d9c75fd76cb"
+     },
+     {
+      "path": "models/gt3r/preview/spin_19.jpg",
+      "size": 50340,
+      "sha256": "39d6516b8a5274e6d5fce7acf6532e387d67ed36189f6a851924ced9d03cbb96"
+     },
+     {
+      "path": "models/gt3r/preview/spin_20.jpg",
+      "size": 50862,
+      "sha256": "2dc83d048942f2f4ad47c660357d0ce57c195699504c8e64257548dba1e84359"
+     },
+     {
+      "path": "models/gt3r/preview/spin_21.jpg",
+      "size": 51048,
+      "sha256": "6e11beb6a5226bf3f36d780f962b4716339cfed4772dd223633af322c693e7d7"
+     },
+     {
+      "path": "models/gt3r/preview/spin_22.jpg",
+      "size": 51053,
+      "sha256": "4481b1c0202a6b3b11f29f5211298e252f5aa5857d50fcc574685c05e8323f85"
+     },
+     {
+      "path": "models/gt3r/preview/spin_23.jpg",
+      "size": 51080,
+      "sha256": "af173dea73fbd1d3eded8d49f4a26220d983c4abdfbfec75d354e0c3c83073c1"
+     },
+     {
+      "path": "models/gt3r/preview/spin_24.jpg",
+      "size": 51023,
+      "sha256": "637baf22d1f31b8733870c8ca1652304c5d7f4b0d98be090be4f65aa4f4dde31"
+     },
+     {
+      "path": "models/gt3r/preview/spin_25.jpg",
+      "size": 49686,
+      "sha256": "ce7ee93022abec0903e54a37a7ad3d1f9d317626fdb02f672ec3318ac402b72a"
+     },
+     {
+      "path": "models/gt3r/preview/spin_26.jpg",
+      "size": 47618,
+      "sha256": "7db84bb9fc4eec2a34bf4475a13825f7c2b5d698408c37e402d65f5014b065b8"
+     },
+     {
+      "path": "models/gt3r/preview/spin_27.jpg",
+      "size": 44783,
+      "sha256": "f91b151548b2f801b41d8f72bb780641bbe7633f6d4f86a04df0035d06b12063"
+     },
+     {
+      "path": "models/gt3r/preview/spin_28.jpg",
+      "size": 41028,
+      "sha256": "3631ef351b6761f57b7d47e54a10e047f05f0e4b256a3b866a914b999f5c14c0"
+     },
+     {
+      "path": "models/gt3r/preview/spin_29.jpg",
+      "size": 39900,
+      "sha256": "3810bd6b486df00b547352e1d2497b05ebcad4ac0f71171c67db7b80233d4f3d"
+     },
+     {
+      "path": "models/gt3r/preview/spin_30.jpg",
+      "size": 41076,
+      "sha256": "c4a352095d66f95e222be2fbd6983c3868abcd83b4236a1a39b0a72072a15f7f"
+     },
+     {
+      "path": "models/gt3r/preview/spin_31.jpg",
+      "size": 44701,
+      "sha256": "4ce285b009b023c5bacf8f9ef37ad9b4d69d5d43d9a12553841786908a2a1af0"
+     },
+     {
+      "path": "models/gt3r/preview/spin_32.jpg",
+      "size": 47615,
+      "sha256": "059fccfd10fd683ed60f38b12258dad027cb8802f48f39062041ee619a92acf3"
+     },
+     {
+      "path": "models/gt3r/preview/spin_33.jpg",
+      "size": 49899,
+      "sha256": "7cf6de93f556d98c5dec975c9fa8b345db90bf4fc7049a5fa092b95723b716b2"
+     },
+     {
+      "path": "models/gt3r/preview/spin_34.jpg",
+      "size": 51738,
+      "sha256": "dd4998b2fc60df8e58b5f6036badd7a035e306e255becf641375fba5d76a5517"
+     },
+     {
+      "path": "models/gt3r/preview/spin_35.jpg",
+      "size": 52814,
+      "sha256": "1936b40d6c17ec122958c6ff04ddbd08594c9a0838a7f1ee3bccf3167ba6f0ce"
+     },
+     {
+      "path": "models/gt3r/preview/spin_36.jpg",
+      "size": 52935,
+      "sha256": "a4262ff68b5130bbdc76d5e67fd23500d4806d0a052c48d183bd6b0911ec73ea"
+     },
+     {
+      "path": "models/gt3r/preview/spin_37.jpg",
+      "size": 53866,
+      "sha256": "0d38592da65bb5df5b5a84dec5d5debda5d9e485326075f9243b61ce1403db1e"
+     },
+     {
+      "path": "models/gt3r/preview/spin_38.jpg",
+      "size": 53511,
+      "sha256": "4220dc245ad9b0bca0ba84c99bca17558ca65f8333a4d3f892024c45881c40df"
+     },
+     {
+      "path": "models/gt3r/preview/spin_39.jpg",
+      "size": 53652,
+      "sha256": "58bdd9b35545a940c58f17a874de5008e60f173980db9c3b77ac8090aa59442f"
+     },
+     {
+      "path": "models/gt3r/preview/spin_40.jpg",
+      "size": 54051,
+      "sha256": "392de9f69d977e2fa5c83442c804671b5a3a5c716d763043b0af87a9663122d8"
+     },
+     {
+      "path": "models/gt3r/preview/spin_41.jpg",
+      "size": 54051,
+      "sha256": "a93430931349f76163d32aab9e5d318c65669ee748880a4eeb159027512ca69c"
+     },
+     {
+      "path": "models/gt3r/preview/spin_42.jpg",
+      "size": 54078,
+      "sha256": "71b027640fd2ff1c96b5dcb9d25d85f2cff2674a6f39d13ffd06327dec62959d"
+     },
+     {
+      "path": "models/gt3r/preview/spin_43.jpg",
+      "size": 53956,
+      "sha256": "ae8fdffc165359fc44c94b773273b3644f0c4cbdedf7debe0f63f0e88cd87b99"
+     },
+     {
+      "path": "models/gt3r/preview/spin_44.jpg",
+      "size": 53783,
+      "sha256": "4adde5dbfc1d5ea29c8fa2e97938731758276b2084a069f6adbc6da44e2e92c6"
+     },
+     {
+      "path": "models/gt3r/preview/spin_45.jpg",
+      "size": 53298,
+      "sha256": "c5736099d35937e03b7287a5d1bae62ae44580b87fc95060f55c4c9dd1aebd9f"
+     },
+     {
+      "path": "models/gt3r/preview/spin_46.jpg",
+      "size": 53812,
+      "sha256": "a306428a8d317946b20bbecdc39505bfe351160beb75d192f80e12bf7b8e0d5b"
+     },
+     {
+      "path": "models/gt3r/preview/spin_47.jpg",
+      "size": 54022,
+      "sha256": "3bd346431214e7c49b84e4b2d28e8924d7c21a029fe9492a9427c87fafaf58b5"
+     },
+     {
+      "path": "models/gt3r/preview/spin_48.jpg",
+      "size": 54889,
+      "sha256": "0ac41da2b682cdb3b5bd3ed046856179d1eb24612838c2f8ff176a26704df373"
+     },
+     {
+      "path": "models/gt3r/preview/spin_49.jpg",
+      "size": 55471,
+      "sha256": "3b06bb5d04afbca7d12f5cf186604affc832b593fb817ec24e6fce2759a02011"
+     },
+     {
+      "path": "models/gt3r/preview/spin_50.jpg",
+      "size": 56197,
+      "sha256": "ef7c77461142224e364294cc164b547952e007ee603ede898da10c773fcadd4c"
+     },
+     {
+      "path": "models/gt3r/preview/spin_51.jpg",
+      "size": 56599,
+      "sha256": "7a72e1fe99d1986e493e69111aa752a99bd83aeb1b69dd191deec0206ad4ffbf"
+     },
+     {
+      "path": "models/gt3r/preview/spin_52.jpg",
+      "size": 56516,
+      "sha256": "bb102642928cf60a3b38cf3108060bff839ca499404e1c685f424c25833eb76c"
+     },
+     {
+      "path": "models/gt3r/preview/spin_53.jpg",
+      "size": 56674,
+      "sha256": "d20ce96b7e7024a8f6304acdbfe1bb7960400a3966154ee68a6427a462c524f1"
+     },
+     {
+      "path": "models/gt3r/preview/spin_54.jpg",
+      "size": 55734,
+      "sha256": "a030b188a366935971cd804c4aead50fbd7de02be8d5b805cd97a317c37fe6f8"
+     },
+     {
+      "path": "models/gt3r/preview/spin_55.jpg",
+      "size": 55387,
+      "sha256": "94dbd433786b3c591bea4a5b057ef7604329ef1715846b61172048e061a0f3af"
+     },
+     {
+      "path": "models/gt3r/preview/spin_56.jpg",
+      "size": 54541,
+      "sha256": "f6c5576894dfa8a4fd1880e8b72e81b52ca4c16834144b36e89473681f1624cb"
+     },
+     {
+      "path": "models/gt3r/preview/spin_57.jpg",
+      "size": 53950,
+      "sha256": "754fd95b8df3f93cfa1598f5fe4abc8bd86a2b3c14811b52a95efa336d5fabd7"
+     },
+     {
+      "path": "models/gt3r/preview/spin_58.jpg",
+      "size": 52805,
+      "sha256": "3db02b32e6ba39c0ba74fcc16db2e67229a5861fb3f3c629c785812b97a75a28"
+     },
+     {
+      "path": "models/gt3r/preview/spin_59.jpg",
+      "size": 51312,
+      "sha256": "913aceae6d14ebbc2b2fed14b6aff5565daf66d1c3dac1c026bff349a11fd7af"
+     },
+     {
+      "path": "models/gt3r/preview/spin_60.jpg",
+      "size": 49672,
+      "sha256": "c0df335963cbe5e6b280c624a4b842f68adbc4a4eb7ca35c96aeadacc00f493b"
+     },
+     {
+      "path": "models/gt3r/preview/spin_61.jpg",
+      "size": 47040,
+      "sha256": "505227d443c665517a06441f1f12f1ce01a2552f9c9b7d515f971d996d2a84cc"
+     },
+     {
+      "path": "models/gt3r/preview/spin_62.jpg",
+      "size": 44444,
+      "sha256": "49570f5947a1cd9e952949f4c54cc31036fe8382647ed873fc11d675f6ba3a50"
+     },
+     {
+      "path": "models/gt3r/preview/spin_63.jpg",
+      "size": 40501,
+      "sha256": "274f46d471066811a61593786dc0d94ee2efb6d113346253e18bbb0a5ba4fa89"
+     },
+     {
+      "path": "models/gt3r/preview/spin_64.jpg",
+      "size": 36769,
+      "sha256": "2a742154b0c603e6bacd034e0b506996f9bb29bfb584f80ddb61554f76dcd282"
+     },
+     {
+      "path": "models/gt3r/preview/spin_65.jpg",
+      "size": 34678,
+      "sha256": "bcacc6cf33e7b119b2a723052e1741913cbf47460c3bdf8f9f728d60026ed849"
+     },
+     {
+      "path": "models/gt3r/preview/spin_66.jpg",
+      "size": 35134,
+      "sha256": "6c4a9c8a5b2512205651f8e2098cf6b13623a04b4b9f473185616883bed47276"
+     },
+     {
+      "path": "models/gt3r/preview/spin_67.jpg",
+      "size": 37259,
+      "sha256": "1df6d25c2bfb4ce835dc3b92420b24faa8cbcb240fc71e852b2ee40e5865081a"
+     },
+     {
+      "path": "models/gt3r/preview/spin_68.jpg",
+      "size": 39688,
+      "sha256": "3d483d34e04927c638ba78f2a20c65dff0175e28fff15f1be66e2c9324de4cf6"
+     },
+     {
+      "path": "models/gt3r/preview/spin_69.jpg",
+      "size": 41138,
+      "sha256": "b26233dd2a7257dadd498c36868a5c99f094050076d07ac538ab3c9103e096dd"
+     },
+     {
+      "path": "models/gt3r/preview/spin_70.jpg",
+      "size": 43003,
+      "sha256": "99eb87673b5f3ad467df1cbf543885e9dcdbfda79ae43fc036320e18180a510a"
+     },
+     {
+      "path": "models/gt3r/preview/spin_71.jpg",
+      "size": 43901,
+      "sha256": "87b5b405440cd30a9b6e7e9d9eba2d05de4b5e29b8370df0cfe6c511f46fa7f3"
+     }
+    ],
+    "shots": [
+     {
+      "title": "大灯",
+      "path": "models/gt3r/preview/shot_lights.jpg",
+      "size": 45795,
+      "sha256": "e06cc92f510d9d6f0283d6a55026255eac4cacee909d795f7afa61f193c62a0d"
+     },
+     {
+      "title": "刹车",
+      "path": "models/gt3r/preview/shot_brake.jpg",
+      "size": 53179,
+      "sha256": "fb2f30891ffcd45bbc647afef32d613d1d894ed138b39f9ed2fdda0421f88990"
+     },
+     {
+      "title": "转向",
+      "path": "models/gt3r/preview/shot_turn.jpg",
+      "size": 51162,
+      "sha256": "9348c80793d4ec00d2823af5865228086a16f5a91c41ee2d295b5cdf314ec734"
+     },
+     {
+      "title": "倒车",
+      "path": "models/gt3r/preview/shot_reverse.jpg",
+      "size": 49959,
+      "sha256": "576d55980a7eaa92791d4e4b1143365a3c7782b4fab75459677a9c9a369c9df1"
+     },
+     {
+      "title": "车门",
+      "path": "models/gt3r/preview/shot_doors.jpg",
+      "size": 42869,
+      "sha256": "ed37fb34a9413023ed26503b7d5ccd0513d61e8e9d068c8a900fa3feb4f8f456"
+     },
+     {
+      "title": "前后备箱",
+      "path": "models/gt3r/preview/shot_flaps.jpg",
+      "size": 58533,
+      "sha256": "f0d001a3bbea429d9ef4be430010fadc53f397c03f1b11fc5b7a2b5a182b43e5"
+     }
+    ]
+   },
+   "download_size": 6737408
   }
  ]
 }

@@ -1,0 +1,8 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "GT3R_gold_hat"
+albedo_color = Color( 0.106667, 0.082963, 0.0325926, 1 )
+metallic = 0.88
+metallic_specular = 0.6
+roughness = 0.28

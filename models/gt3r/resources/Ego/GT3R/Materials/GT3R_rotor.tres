@@ -1,0 +1,16 @@
+[gd_resource type="SpatialMaterial" load_steps=3 format=2]
+
+[ext_resource path="res://Ego/GT3R/Textures/GT3R_RotorNrml.png" type="Texture" id=1]
+
+[ext_resource path="res://Ego/GT3R/Textures/GT3R_RotorRough.png" type="Texture" id=2]
+
+[resource]
+resource_name = "GT3R_rotor"
+albedo_color = Color( 0.0681481, 0.0681481, 0.0711111, 1 )
+metallic = 0.9
+metallic_specular = 0.5
+roughness = 1
+normal_enabled = true
+normal_texture = ExtResource( 1 )
+roughness_texture = ExtResource( 2 )
+roughness_texture_channel = 4

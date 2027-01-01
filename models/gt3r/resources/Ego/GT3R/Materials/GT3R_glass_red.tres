@@ -1,0 +1,10 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "GT3R_glass_red"
+albedo_color = Color( 0.0414815, 0.00296296, 0.00296296, 0.65 )
+metallic = 0
+metallic_specular = 0.8
+roughness = 0.05
+flags_transparent = true
+params_cull_mode = 2

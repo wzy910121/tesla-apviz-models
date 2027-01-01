@@ -1,0 +1,8 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "GT3R_rollcage"
+albedo_color = Color( 0.0681481, 0.0711111, 0.077037, 1 )
+metallic = 0.68
+metallic_specular = 0.55
+roughness = 0.34

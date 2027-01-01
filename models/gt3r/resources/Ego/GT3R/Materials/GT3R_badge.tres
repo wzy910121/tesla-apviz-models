@@ -1,0 +1,15 @@
+[gd_resource type="SpatialMaterial" load_steps=3 format=2]
+
+[ext_resource path="res://Ego/GT3R/Textures/GT3R_Badge.png" type="Texture" id=1]
+
+[ext_resource path="res://Ego/GT3R/Textures/GT3R_BadgeNrml.png" type="Texture" id=2]
+
+[resource]
+resource_name = "GT3R_badge"
+albedo_texture = ExtResource( 1 )
+albedo_color = Color( 0.2, 0.2, 0.2, 1 )
+metallic = 0.55
+metallic_specular = 0.6
+roughness = 0.28
+normal_enabled = true
+normal_texture = ExtResource( 2 )

@@ -1,0 +1,8 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+resource_name = "GT3R_metal"
+albedo_color = Color( 0.0711111, 0.0725926, 0.077037, 1 )
+metallic = 0.82
+metallic_specular = 0.5
+roughness = 0.38

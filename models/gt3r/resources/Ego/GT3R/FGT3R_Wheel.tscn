@@ -1,0 +1,55 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://Ego/GT3R/FGT3R_Wheel.gd" type="Script" id=1]
+[ext_resource path="res://Ego/GT3R/Meshes/GT3R_WheelFR.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://Ego/GT3R/Materials/GT3R_decal_bbs.tres" type="Material" id=3]
+[ext_resource path="res://Ego/GT3R/Materials/GT3R_chrome.tres" type="Material" id=4]
+[ext_resource path="res://Ego/GT3R/Materials/GT3R_metal_dark.tres" type="Material" id=5]
+[ext_resource path="res://Ego/GT3R/Materials/GT3R_plastic_gloss.tres" type="Material" id=6]
+[ext_resource path="res://Ego/GT3R/Materials/GT3R_rim.tres" type="Material" id=7]
+[ext_resource path="res://Ego/GT3R/Materials/GT3R_tire.tres" type="Material" id=8]
+[ext_resource path="res://Ego/GT3R/Meshes/GT3R_WheelFL.mesh" type="ArrayMesh" id=9]
+[ext_resource path="res://Ego/GT3R/Meshes/GT3R_WheelRR.mesh" type="ArrayMesh" id=10]
+[ext_resource path="res://Ego/GT3R/Meshes/GT3R_WheelRL.mesh" type="ArrayMesh" id=11]
+
+[node name="Spatial" type="Spatial"]
+script = ExtResource( 1 )
+
+[node name="WheelFrontR" type="MeshInstance" parent="."]
+mesh = ExtResource( 2 )
+material/0 = ExtResource( 3 )
+material/1 = ExtResource( 4 )
+material/2 = ExtResource( 5 )
+material/3 = ExtResource( 6 )
+material/4 = ExtResource( 7 )
+material/5 = ExtResource( 8 )
+
+[node name="WheelFrontL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 9 )
+material/0 = ExtResource( 3 )
+material/1 = ExtResource( 4 )
+material/2 = ExtResource( 5 )
+material/3 = ExtResource( 6 )
+material/4 = ExtResource( 7 )
+material/5 = ExtResource( 8 )
+
+[node name="WheelRearR" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 10 )
+material/0 = ExtResource( 3 )
+material/1 = ExtResource( 4 )
+material/2 = ExtResource( 5 )
+material/3 = ExtResource( 6 )
+material/4 = ExtResource( 7 )
+material/5 = ExtResource( 8 )
+
+[node name="WheelRearL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 11 )
+material/0 = ExtResource( 3 )
+material/1 = ExtResource( 4 )
+material/2 = ExtResource( 5 )
+material/3 = ExtResource( 6 )
+material/4 = ExtResource( 7 )
+material/5 = ExtResource( 8 )
